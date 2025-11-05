@@ -77,8 +77,3 @@ Inventory
 	* Product(ManyToOne)
 	* Quantity
 	* User(Vendor)(ManyToOne)
-
-
-	
-	
-	
