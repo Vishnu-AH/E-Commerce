@@ -1,0 +1,84 @@
+Entities
+
+UserProfile
+	* ID
+	* First_Name
+	* Last_Name
+	* E-mail
+	* Password
+	* Phone_Number
+
+Address
+	* ID
+	* Address_Line1
+	* Address_Line2
+	* City
+	* State
+	* Postal_Code
+	* Country
+
+UserXAddress
+	* ID
+	* User(ManyToOne)
+	* Address(ManyToOne)
+
+UserXRole
+	* ID
+	* User(ManyToOne)
+	* Role(ManyToOne)
+
+Role
+	* ID
+	* Name
+
+ProductCategory
+	* ID
+	* Name
+
+Product
+	* ID
+	* Name
+	* Manufactured_Date
+	* Expiry_Date
+	* Description
+
+UserXProduct
+	* ID
+	* User(ManyToOne)
+	* Product(ManyToOne)
+
+ProductXProductCategory
+	* ID
+	* Product(ManyToOne)
+	* ProductCategory(ManyToOne)
+
+Cart
+	* ID
+	* User(OneToOne)
+	* Product
+	* Quantity
+	* Total_Price
+
+Orders
+	* ID
+	* Product(ManyToOne)
+	* Payment_mode
+	* Shipping_Address
+	* Delivery_Status
+	* Expected_Date
+
+UserXOrders
+	* ID
+	* User(ManyToOne)
+	* Order(ManyToOne)
+
+Inventory
+	* ID
+	* Product(ManyToOne)
+	* Quantity
+	* User(Vendor)(ManyToOne)
+
+
+	
+	
+	
